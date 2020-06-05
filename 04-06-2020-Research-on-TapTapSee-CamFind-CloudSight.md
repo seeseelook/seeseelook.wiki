@@ -9,9 +9,10 @@
 - Technical issues of it not being able to run on certain devices
 
 # CamFind
+The first app made by CloudSightmainly for multi object detection including background, might be made using the whole scene understanding/captioning API that is provided by CloudSight.
+Not catered towards visually impaired users.
 
-### Comments
-CamFind fair worth in App review as compared with TapTapSee
+> CamFind fair worst in App review as compared with TapTapSee
 
 ### Notes
 From wikipedia: In April 2015, CloudSight evolved CamFind a step further by releasing social network capabilities within the application. The app now features the ability for users to share the items they identify, as well as see the items that others are identifying with CamFind.
@@ -41,8 +42,10 @@ It uses WebWorkers which are Amazon mechanical turk to help analysis the images 
 - Both application still has issues even in 2020 eventhough it has been developed for over 8 years.
 
 # Reference
-A Review of the TapTapSee, CamFind, and Talking Goggles Object Identification Apps for the iPhone ([link](https://www.afb.org/aw/14/7/15675))
-What is This?: A Review of the VizWiz, Digit-Eyes, and LookTel Recognizer Apps for the iPhone ([link](https://www.afb.org/aw/13/4/15820))
+- A Review of the TapTapSee, CamFind, and Talking Goggles Object Identification Apps for the iPhone ([link](https://www.afb.org/aw/14/7/15675))
+- What is This?: A Review of the VizWiz, Digit-Eyes, and LookTel Recognizer Apps for the iPhone ([link](https://www.afb.org/aw/13/4/15820))
+
+> The articles by AFB is in 2012 and 2013, many thing might have changed ever since
 
 
 
